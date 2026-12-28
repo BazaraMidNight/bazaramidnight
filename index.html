@@ -13,21 +13,15 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}
 .brand{font-size:clamp(22px,2.6vw,32px);font-weight:bold;letter-spacing:-1.5px;color:#e5d6c9;text-shadow:0 2px 0 #6f1016,0 0 18px #a20b17}
 nav{display:flex;gap:clamp(14px,3vw,38px);align-items:center}nav a{font-size:15px;color:#ddd0c8;transition:.2s}nav a:hover,nav a.active{color:#ff7777;text-shadow:0 0 12px #a51019}
 .menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:6px}
-.hero{min-height:460px;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;padding:70px 20px;background:
-radial-gradient(circle at 52% 34%,rgba(197,14,25,.72) 0 8%,rgba(95,5,13,.45) 20%,transparent 39%),
-linear-gradient(180deg,rgba(10,3,4,.15),rgba(8,5,5,.96)),
-linear-gradient(110deg,#16090b,#3c090d 48%,#120708)}
-.hero:before{content:"";position:absolute;inset:0;background:
-radial-gradient(ellipse at 50% 100%,rgba(157,18,23,.26),transparent 55%),
-repeating-linear-gradient(115deg,transparent 0 70px,rgba(0,0,0,.16) 71px 73px);
-opacity:.9}
-.hero:after{content:"";position:absolute;width:250px;height:250px;border-radius:50%;top:38px;left:50%;transform:translateX(-50%);background:radial-gradient(circle at 35% 35%,#fa7770,#a30c17 58%,#42070d 78%);box-shadow:0 0 65px #a51019,0 0 140px rgba(145,0,12,.35);opacity:.58}
+.hero{min-height:clamp(390px,42vw,560px);position:relative;display:grid;place-items:end center;text-align:center;overflow:hidden;padding:34px 20px 34px;background:#100607 url("banner-bazaramidnight.png") center 48%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,3,4,.02) 38%,rgba(5,3,4,.78) 100%)}
+.hero:after{content:none}
 .hero-inner{position:relative;z-index:1;max-width:900px}
-.hero-kicker{font-size:12px;letter-spacing:5px;color:#e3a8a0;text-transform:uppercase}
+.hero-kicker{font-size:12px;letter-spacing:4px;color:#f0c5bd;text-transform:uppercase;text-shadow:0 2px 8px #000}
 .hero h1{font-size:clamp(42px,8vw,88px);line-height:.98;margin:18px 0 12px;letter-spacing:-3px;color:#eadbd0;text-shadow:0 3px #641017,0 0 26px #8d121b}
 .hero h1 span{color:#d52b32}
 .hero-rule{width:180px;height:1px;background:linear-gradient(90deg,transparent,#c42a30,transparent);margin:22px auto}
-.hero p{font-size:clamp(16px,2vw,20px);line-height:1.6;color:#dfd0c9;max-width:650px;margin:0 auto 28px}
+.hero p{font-size:clamp(15px,1.7vw,18px);line-height:1.5;color:#f0e4dc;max-width:650px;margin:8px auto 18px;text-shadow:0 2px 8px #000}
 .btn{display:inline-block;border:1px solid #a91c25;background:linear-gradient(180deg,#8e111a,#4d080e);color:#fff1e9;padding:13px 25px;border-radius:3px;box-shadow:0 0 22px rgba(165,16,25,.22);transition:.2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 0 28px rgba(205,29,39,.42)}
 .section{max-width:1180px;margin:auto;padding:48px 24px}
@@ -68,7 +62,7 @@ footer{border-top:1px solid #4a171d;background:#090506;text-align:center;padding
 footer strong{display:block;color:#e0cfc3;font-size:20px;margin-bottom:8px}
 .empty{display:none;color:var(--muted);padding:20px;text-align:center}
 @media(max-width:800px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#0b0607;padding:18px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.features{grid-template-columns:1fr}.feature{padding:12px 8px}.featured{grid-template-columns:1fr}.collection{grid-template-columns:1fr 1fr}.story{min-height:220px}.cover{min-height:220px}}
-@media(max-width:520px){.story{grid-template-columns:35% 65%;min-height:230px}.story-content{padding:15px 13px}.story p{font-size:12px}.cover{min-height:230px}.collection{grid-template-columns:1fr}.latest-list{grid-template-columns:1fr}.hero{min-height:410px}.hero:after{width:190px;height:190px}.collection-head{align-items:flex-start;gap:12px;flex-direction:column}.search{width:100%}}
+@media(max-width:520px){.hero{min-height:390px;background-position:50% 48%}.story{grid-template-columns:35% 65%;min-height:230px}.story-content{padding:15px 13px}.story p{font-size:12px}.cover{min-height:230px}.collection{grid-template-columns:1fr}.latest-list{grid-template-columns:1fr}.hero{min-height:410px}.hero:after{width:190px;height:190px}.collection-head{align-items:flex-start;gap:12px;flex-direction:column}.search{width:100%}}
 </style>
 </head>
 <body>
@@ -83,10 +77,8 @@ footer strong{display:block;color:#e0cfc3;font-size:20px;margin-bottom:8px}
 <main>
 <section class="hero" id="beranda">
   <div class="hero-inner">
-    <div class="hero-kicker">Ruang bagi kisah-kisah gelap</div>
-    <h1>Bazara<span>Mid</span>Night</h1>
-    <div class="hero-rule"></div>
-    <p><strong>Kumpulan Novel Horor Indonesia</strong><br>Kisah-kisah kelam, ritual, dan rahasia yang tersembunyi di balik kehidupan manusia.</p>
+    <div class="hero-kicker">Kumpulan Novel Horor Indonesia</div>
+    <p>Kisah-kisah kelam, ritual, dan rahasia yang tersembunyi di balik kehidupan manusia.</p>
     <a class="btn" href="#koleksi">Jelajahi Cerita&nbsp; →</a>
   </div>
 </section>
