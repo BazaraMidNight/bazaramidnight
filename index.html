@@ -64,6 +64,52 @@ footer{padding:30px 18px;border-top:1px solid #482027;background:#090607;text-al
 footer strong{display:block;margin-bottom:8px;color:#e5d6cc;font: bold 22px Georgia,serif}
 @media(max-width:850px){nav{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 24px;background:#0b0708;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.features{grid-template-columns:1fr;gap:4px}.feature{padding:9px 2px}.featured{grid-template-columns:1fr}.collection{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.hero{min-height:420px;padding-bottom:40px;background-position:50% 42%}.hero h1{letter-spacing:-1px}.wrap{padding-left:17px;padding-right:17px}.section{padding-top:42px;padding-bottom:42px}.story-card{grid-template-columns:34% 66%;min-height:245px}.art{min-height:245px}.story-body{padding:15px 13px}.story-body p{font-size:12px}.story-body h3{font-size:19px}.collection{grid-template-columns:1fr}.collection-head{align-items:stretch;flex-direction:column}.search{width:100%}.latest-list{grid-template-columns:1fr}.section-heading:after{display:none}}
+
+/* Kartu unggulan Ikatan yang Terlepas memakai artwork sampul; teks dan tombol tetap HTML */
+.story-card.featured-cover{
+  min-height:300px;
+  display:flex;
+  align-items:stretch;
+  background:#080708 url("ikatan-yang-terlepas-cover.png") center/cover no-repeat;
+  border-color:#74232b;
+  position:relative;
+}
+.story-card.featured-cover:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(5,5,6,.02) 0%,rgba(5,5,6,.12) 38%,rgba(5,5,6,.82) 54%,rgba(5,5,6,.94) 100%);
+}
+.story-card.featured-cover .story-body{
+  position:relative;
+  z-index:1;
+  width:57%;
+  margin-left:auto;
+  padding:24px 25px;
+}
+.story-card.featured-cover .story-body h3{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(22px,2.2vw,29px);
+  text-transform:uppercase;
+  letter-spacing:.3px;
+  text-shadow:0 2px 12px #000;
+}
+.story-card.featured-cover .story-body p{
+  color:#e5d9d3;
+  font:14px/1.6 Georgia,"Times New Roman",serif;
+}
+.book-cover.ikatan-cover{
+  background:url("ikatan-yang-terlepas-cover.png") 24% center/cover no-repeat;
+  border:1px solid #6e2b31;
+}
+.book-cover.ikatan-cover:after{background:linear-gradient(0deg,#0005,transparent 65%)}
+@media(max-width:560px){
+  .story-card.featured-cover{min-height:245px;background-position:30% center}
+  .story-card.featured-cover:before{background:linear-gradient(90deg,rgba(5,5,6,.05) 0%,rgba(5,5,6,.35) 30%,rgba(5,5,6,.9) 58%,rgba(5,5,6,.96) 100%)}
+  .story-card.featured-cover .story-body{width:68%;padding:15px 13px}
+  .story-card.featured-cover .story-body p{font-size:12px}
+}
+
 </style>
 </head>
 <body>
@@ -92,9 +138,13 @@ footer strong{display:block;margin-bottom:8px;color:#e5d6cc;font: bold 22px Geor
 <section class="wrap section" id="unggulan">
   <div class="section-heading"><div><h2>Cerita Unggulan</h2><p>Masuki kisah yang menyimpan rahasia di balik kegelapan.</p></div></div>
   <div class="featured">
-    <article class="story-card">
-      <div class="art tasbih" role="img" aria-label="Ilustrasi tasbih tua dalam suasana gelap"></div>
-      <div class="story-body"><h3>Ikatan yang Terlepas</h3><span class="status done">Selesai</span><p>Kisah Hasbi dan tasbih warisan kakeknya, yang menyimpan kekuatan sekaligus rahasia kelam dari masa lalu.</p><a class="btn btn-small" href="ikatan-yang-terlepas.html">Baca Sekarang&nbsp; ›</a></div>
+    <article class="story-card featured-cover">
+      <div class="story-body">
+        <h3>Ikatan yang Terlepas</h3>
+        <span class="status done">Selesai</span>
+        <p>Kisah Hasbi dan tasbih warisan kakeknya, yang menyimpan kekuatan sekaligus segel iblis dari masa lalu.</p>
+        <a class="btn btn-small" href="ikatan-yang-terlepas.html">Baca Sekarang&nbsp; ›</a>
+      </div>
     </article>
     <article class="story-card">
       <div class="art manten" role="img" aria-label="Ilustrasi suasana pernikahan ritual di bawah bulan merah"></div>
@@ -105,7 +155,7 @@ footer strong{display:block;margin-bottom:8px;color:#e5d6cc;font: bold 22px Geor
 <section class="wrap section" id="koleksi">
   <div class="collection-head"><div><h2>Koleksi Cerita</h2><p style="color:var(--muted);font:13px Arial,sans-serif;margin:7px 0 0">Pilih cerita yang ingin kamu baca.</p></div><input class="search" id="search" type="search" placeholder="Cari judul cerita..." aria-label="Cari judul cerita"></div>
   <div class="collection" id="collection">
-    <article class="book" data-title="ikatan yang terlepas"><div class="book-cover"></div><div><h3><a href="ikatan-yang-terlepas.html">Ikatan yang Terlepas</a></h3><small>Horor · Selesai · 8 Bab</small></div></article>
+    <article class="book" data-title="ikatan yang terlepas"><div class="book-cover ikatan-cover"></div><div><h3><a href="ikatan-yang-terlepas.html">Ikatan yang Terlepas</a></h3><small>Horor · Selesai · 8 Bab</small></div></article>
     <article class="book" data-title="getih manten"><div class="book-cover red"></div><div><h3>Getih Manten</h3><small>Horor · Sedang ditulis</small></div></article>
     <article class="book" data-title="cerita berikutnya"><div class="book-cover empty"></div><div><h3>Cerita Berikutnya</h3><small>Karya mendatang · Segera hadir</small></div></article>
   </div>
