@@ -97,66 +97,78 @@ footer strong{display:block;margin-bottom:8px;color:#e5d6cc;font: bold 22px Geor
 }
 
 
-/* Cerita Unggulan: komposisi sampul horizontal seperti referensi */
+
+/* Revisi final kartu Ikatan yang Terlepas: satu sampul horizontal utuh */
 .story-card.featured-cover{
   display:flex;
   position:relative;
   min-height:275px;
-  background:#080607 url("ikatan-yang-terlepas-cover.png") center/cover no-repeat;
+  overflow:hidden;
   border:1px solid #64232a;
+  border-radius:9px;
+  background:#080607 url("ikatan-yang-terlepas-cover.png") center center/cover no-repeat;
+  box-shadow:0 15px 36px #0005;
 }
 .story-card.featured-cover:before{
   content:"";
   position:absolute;
   inset:0;
   background:linear-gradient(90deg,
-    rgba(5,4,5,.02) 0%,
-    rgba(5,4,5,.08) 36%,
-    rgba(5,4,5,.76) 53%,
-    rgba(5,4,5,.96) 100%);
+    rgba(5,4,5,0) 0%,
+    rgba(5,4,5,0) 43%,
+    rgba(5,4,5,.32) 51%,
+    rgba(5,4,5,.86) 64%,
+    rgba(5,4,5,.94) 100%);
   pointer-events:none;
 }
 .story-card.featured-cover .story-body{
   position:relative;
   z-index:1;
-  width:57%;
+  width:54%;
   margin-left:auto;
-  padding:25px 22px;
+  padding:22px 20px;
   display:flex;
   flex-direction:column;
   align-items:flex-start;
   justify-content:center;
 }
 .story-card.featured-cover .story-body h3{
-  margin:0 0 12px;
+  margin:0 0 11px;
   color:#f4e9e5;
-  font: bold clamp(20px,2vw,27px)/1.15 Georgia,"Times New Roman",serif;
+  font:bold clamp(19px,1.65vw,23px)/1.16 Georgia,"Times New Roman",serif;
 }
+.story-card.featured-cover .story-body .status{margin:0 0 11px}
 .story-card.featured-cover .story-body p{
-  margin:12px 0 17px;
+  max-width:290px;
+  margin:0 0 15px;
   color:#e7deda;
-  font:13px/1.5 Arial,sans-serif;
+  font:12px/1.5 Arial,sans-serif;
 }
-.story-card.featured-cover .status{
-  margin:0;
-}
-.story-card.featured-cover .btn{
-  margin-top:0;
+.story-card.featured-cover .story-body .btn{margin-top:0}
+@media(max-width:850px){
+  .story-card.featured-cover{min-height:255px}
+  .story-card.featured-cover .story-body{width:55%;padding:18px 16px}
+  .story-card.featured-cover .story-body h3{font-size:21px}
 }
 @media(max-width:560px){
   .story-card.featured-cover{
     min-height:235px;
-    background-position:32% center;
+    background-position:center center;
   }
   .story-card.featured-cover:before{
-    background:linear-gradient(90deg,rgba(5,4,5,.02) 0%,rgba(5,4,5,.28) 31%,rgba(5,4,5,.88) 57%,rgba(5,4,5,.97) 100%);
+    background:linear-gradient(90deg,
+      rgba(5,4,5,0) 0%,
+      rgba(5,4,5,.16) 35%,
+      rgba(5,4,5,.78) 54%,
+      rgba(5,4,5,.95) 100%);
   }
   .story-card.featured-cover .story-body{
-    width:65%;
-    padding:15px 12px;
+    width:57%;
+    padding:14px 11px;
   }
-  .story-card.featured-cover .story-body h3{font-size:18px}
-  .story-card.featured-cover .story-body p{font-size:11px;line-height:1.45;margin:9px 0 12px}
+  .story-card.featured-cover .story-body h3{font-size:17px}
+  .story-card.featured-cover .story-body p{font-size:10px;line-height:1.4;margin-bottom:11px}
+  .story-card.featured-cover .story-body .btn{padding:9px 10px;font-size:10px}
 }
 
 </style>
