@@ -160,26 +160,31 @@ footer strong{display:block;margin-bottom:8px;color:#e5d6cc;font: bold 22px Geor
 }
 
 
-/* Font judul novel horor — hanya judul di Cerita Unggulan */
-#unggulan .story-card:first-child .story-body h3{
-  font-family:"Creepster",Georgia,serif;
+/* Judul novel horor: gaya gothic seperti sampul */
+#unggulan .story-card:first-child .story-body h3.judul-horor{
+  font-family:"Pirata One",Georgia,serif;
   text-transform:uppercase;
-  font-size:clamp(25px,2.4vw,34px);
+  text-align:center;
+  font-size:clamp(30px,3.1vw,43px);
   font-weight:400;
-  letter-spacing:1.2px;
-  line-height:1.12;
-  color:#eee4dc;
-  text-shadow:0 2px 8px #000,0 0 12px rgba(160,25,35,.45);
+  letter-spacing:.7px;
+  line-height:.86;
+  color:#e8d4c8;
+  text-shadow:
+    2px 2px 0 #57151b,
+    -1px -1px 0 #000,
+    0 0 12px rgba(139,32,40,.55);
+  margin:0 0 14px;
 }
 @media(max-width:560px){
-  #unggulan .story-card:first-child .story-body h3{
-    font-size:22px;
-    letter-spacing:.7px;
+  #unggulan .story-card:first-child .story-body h3.judul-horor{
+    font-size:clamp(24px,7vw,32px);
+    letter-spacing:.4px;
   }
 }
 
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class="topbar">
@@ -209,7 +214,7 @@ footer strong{display:block;margin-bottom:8px;color:#e5d6cc;font: bold 22px Geor
   <div class="featured">
     <article class="story-card featured-cover">
       <div class="story-body">
-        <h3>Ikatan yang Terlepas</h3>
+        <h3 class="judul-horor">IKATAN<br>YANG<br>TERLEPAS</h3>
         <span class="status done">Selesai</span>
         <p>Kisah Hasbi dan tasbih warisan kakeknya, yang menyimpan kekuatan sekaligus rahasia kelam dari masa lalu.</p>
         <a class="btn btn-small" href="ikatan-yang-terlepas.html">Baca Sekarang&nbsp; ›</a>
